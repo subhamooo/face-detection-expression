@@ -1,0 +1,5 @@
+pip install opencv-python tensorflow numpy matplotlib
+opencv-python
+tensorflow
+numpy
+matplotlib
